@@ -1,0 +1,17 @@
+[
+    {
+        "file": "dokumen.pdf",
+        "sha256": "56d31ea331633780d67dd6a33eef9983bb00414f1c0f7a84285099684e01d9cd",
+        "signature": "q2SMwARQ/E36jRIEXZkDwuZsLLx3YSez2cL/lY0bvriLOsk7tAAkj9nYaGvMIGHnfYTGqhVOnXr+Vv9mIGcaAA=="
+    },
+    {
+        "file": "file1.txt",
+        "sha256": "86b03ff420a3356e91c38f7e1e49d6981426fb088eb34b51ccd50e9d70da9e28",
+        "signature": "BeQVqy1No3hm9agNJndht2Kc2WAlPydhzaMUiCeUODPHeORhld67/ZRFw5W61bImIPgW70X1gJY2e+gSBVGwBQ=="
+    },
+    {
+        "file": "file2.txt",
+        "sha256": "da67413235778f72fc224291727dfad3f819c0bba7fd626cab488ac46292d073",
+        "signature": "JhpE76B+ClK9GRJbx+AWtnwlDBJ4cLWlOC6vZQPSSoy34klg/u0VqIXgFsNLS87xAUVOLVBjgtyXvBqGIDLzBw=="
+    }
+]
